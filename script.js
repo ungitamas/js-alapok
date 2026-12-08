@@ -352,3 +352,18 @@
 
 // console.log(janos.age)  
 
+// for (let rep = 4; rep <= 10; rep++) {
+//     console.log(`Edzésgyakorlat - ${rep}. ismétlés 🏋️‍♀️`)
+// }
+
+const janosArray = [
+    'János',
+    'Kovács',
+    2037 - 1991,
+    'tanár',
+    ['Michael', 'Peter', 'Steven']
+  ];
+
+for (let i = 0; i < janosArray.length; i++) {
+    console.log(janosArray[i]);
+}
