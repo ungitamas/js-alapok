@@ -311,22 +311,44 @@
 // console.log(calcAge(years[1]))
 // console.log(calcAge(years[years.length - 1]))
 
-const friends = ["Talabér", "Tekla", "Tóbiás"];
-console.log(friends);
+// const friends = ["Talabér", "Tekla", "Tóbiás"];
+// console.log(friends);
 
-const newLength = friends.push("Martin");
-console.log(friends);
-console.log(newLength);
+// const newLength = friends.push("Martin");
+// console.log(friends);
+// console.log(newLength);
 
-const newLength2 = friends.unshift("Zsombor");
-console.log(friends);
-console.log(newLength2);
+// const newLength2 = friends.unshift("Zsombor");
+// console.log(friends);
+// console.log(newLength2);
 
-const popped = friends.pop();
-console.log(popped);
-console.log(friends);
+// const popped = friends.pop();
+// console.log(popped);
+// console.log(friends);
 
-const shifted = friends.shift();
-console.log(shifted);
-console.log(friends);
+// const shifted = friends.shift();
+// console.log(shifted);
+// console.log(friends);
+
+
+// const janos = {
+//     firstName: 'János',
+//     lastName: 'Kovács',
+//     birthYear: 1991,
+//     job: 'kábeldugdosó',
+//     friends: ['Balázs', 'Talabér', 'SAEH',' Ungi Tamás'],
+//     hasDriversLicense: true,
+  
+//     calcAge: function () {
+//       this.age = 2037 - this.birthYear
+//       return this.age;
+//     }
+//   };
+
+
+// console.log(janos.age)  
+
+// console.log(janos.calcAge());
+
+// console.log(janos.age)  
 
