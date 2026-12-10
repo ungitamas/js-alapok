@@ -364,6 +364,23 @@ const janosArray = [
     ['Michael', 'Peter', 'Steven']
   ];
 
-for (let i = 0; i < janosArray.length; i++) {
-    console.log(janosArray[i]);
+// for (let i = 0; i < janosArray.length; i++) {
+//     console.log(janosArray[i]);
+// }
+
+// const types = [];
+
+
+// for (let i = 0; i < janosArray.length; i++) {
+//   console.log(janosArray[i], typeof janosArray[i]);
+//   types[i] = typeof janosArray[i];
+// }
+
+// console.log(types);
+
+console.log("--- Csak szöveg ---");
+
+for (let i = 0; i < janosArray.length, i++) {
+  if (typeof janosArray[i] !== "string") continue;
+  
 }
